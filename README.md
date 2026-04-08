@@ -54,6 +54,14 @@ Click the +1, +2, or +3 buttons for each team to update their score in real-time
 3. Scores update in real-time as you click the buttons
 4. Reset functionality can be added as needed
 
+## Future Goals
+
+Here are the first three improvements planned for the project:
+
+- 🔄 **Reset Button** — Add a dedicated reset button so users can clear scores without refreshing the page.
+- 💾 **Score Persistence** — Use browser `localStorage` to save the current scores so they stay the same after closing and reopening the app.
+- ⏱️ **Game Timer** — Add a countdown timer for game periods, with start/pause/reset controls.
+
 ## Project Structure
 
 ```
